@@ -1,8 +1,5 @@
-I'm Cihangir Yaman 
+I'm Cihangir Yaman **Computer Engineering Student at Marmara University**  
 
-**Computer Engineering Student at Marmara University**  
-
-### 🔭 What I'm Up To?
 
 Part-Time Software Developer at **Synova Technology**
 
